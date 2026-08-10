@@ -22,8 +22,3 @@ module "pip" {
 
 }
 
-module "nic" {
-  depends_on = [module.rg, module.vnet, module.subnet, module.pip]
-  source     = "../childmodule/NIC"
-  nic        = var.nic
-}

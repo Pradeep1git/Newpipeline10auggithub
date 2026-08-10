@@ -28,18 +28,7 @@ pip = {
     allocation_method   = "Static"
   }
 }
-nic = {
-  nic01 = {
-    nic_name                      = "nic01"
-    location                      = "East US"
-    resource_group_name           = "RGindia"
-    pip_name                      = "PIPindia"
-    ip_configuration_name         = "nic_ipconfig"
-    private_ip_address_allocation = "Dynamic"
-    subnet_name                   = "Subnetindia"
-    virtual_network_name          = "VNetindia"
-  }
-}
+
 
 
 
