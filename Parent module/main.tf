@@ -1,23 +1,23 @@
 module "rg" {
-  source = "../childmodule/RG"
+  source = "../Childmodule/RG"
   Rg1    = var.Rg1
 }
 
 module "vnet" {
   depends_on = [module.rg]
-  source     = "../childmodule/Vnet"
+  source     = "../Childmodule/Vnet"
   vnet       = var.vnet
 }
 
 module "subnet" {
   depends_on = [module.vnet]
-  source     = "../childmodule/Subnet"
+  source     = "../Childmodule/Subnet"
   subnet     = var.subnet
 }
 
 module "pip" {
   depends_on = [module.rg]
-  source     = "../childmodule/PIP"
+  source     = "../Childmodule/PIP"
   pip        = var.pip
 
 }
